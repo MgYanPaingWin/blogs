@@ -5,6 +5,7 @@ import App from "../App";
 import Home from '../pages/Home';
 import About from '../pages/About';
 import Contact from '../pages/Contact';
+import BlogDetail from '../pages/BlogDetail';
 
 const router = createBrowserRouter([
   {
@@ -16,12 +17,16 @@ const router = createBrowserRouter([
             element : <Home/>
         },
         {
-            path : 'about',
+            path : '/about',
             element : <About/>
         },
         {
-            path : 'contact',
+            path : '/contact',
             element : <Contact/>
+        },
+        {
+            path : '/blogs/:id',
+            element : <BlogDetail/>
         }
     ]
   },
